@@ -5,3 +5,5 @@ SanrioGang Archive is a scrapbook for the band's music and all the things you'd 
 If you're the kind of person who opens a folder just to see what's inside, try **LORE DUMP**. There's a little `readme.txt` tucked away in there. Or head to **Fragments** and pick a photo to see it up close.
 
 **[Visit the archive](https://sanriogangarchive.com)** ♡ [Listen on YouTube](https://youtube.com/@sanriogangarchive)
+
+Astro turns the archive into a static site. The taped-photo collage is built with CSS, and a little TypeScript lets you flip through the gallery and open the folders.
