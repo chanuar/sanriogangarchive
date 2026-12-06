@@ -1,48 +1,16 @@
-﻿<p align="center">
-  <a href="https://sanriogangarchive.com">
-    <img src="public/logo.webp" alt="SanrioGang" width="460" />
-  </a>
-</p>
+# [![SanrioGang Archive](assets/archive-cover.svg)](https://sanriogangarchive.com)
 
-<h1 align="center">SanrioGang Archive</h1>
+A home for the band's songs, photos and odd little fragments that would otherwise end up scattered across old folders. Start with a track, then dig through the collage.
 
-<p align="center">
-  <strong>A space of our own on the web.</strong><br />
-  Music, memories & fragments from the SanrioGang universe.
-</p>
+**[Visit the archive](https://sanriogangarchive.com)** · [Listen on YouTube](https://youtube.com/@sanriogangarchive)
 
-<p align="center">
-  <a href="https://sanriogangarchive.com">
-    <img src="https://img.shields.io/badge/VISIT_THE_WEBSITE-sanriogangarchive.com-ff86c8?style=for-the-badge&amp;labelColor=18181b" alt="Visit sanriogangarchive.com" />
-  </a>
-  <a href="https://youtube.com/@sanriogangarchive">
-    <img src="https://img.shields.io/badge/YouTube-SanrioGang_Archive-ff86c8?style=for-the-badge&amp;logo=youtube&amp;logoColor=ff86c8&amp;labelColor=18181b" alt="SanrioGang Archive on YouTube" />
-  </a>
-</p>
+## Run locally
 
----
+Built with Astro, TypeScript and CSS. Use a Node version supported by [`package.json`](package.json).
 
-## The project
+```sh
+npm ci
+npm run dev -- --background
+```
 
-Made for **SanrioGang Archive**, with the group's pink graffiti logo at the heart of its visual identity.
-
-## Inside the archive
-
-- **Music** - tracks, videos and previews.
-- **The archive** - folders, notes and lore.
-- **The gang** - photo collages and shared moments.
-
-## The stack
-
-<p>
-  <img src="https://img.shields.io/badge/Astro-18181b?style=for-the-badge&amp;logo=astro&amp;logoColor=ff86c8" alt="Astro" />
-  <img src="https://img.shields.io/badge/TypeScript-18181b?style=for-the-badge&amp;logo=typescript&amp;logoColor=3178c6" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/HTML5-18181b?style=for-the-badge&amp;logo=html5&amp;logoColor=e34f26" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS-18181b?style=for-the-badge&amp;logo=css&amp;logoColor=bc69f7" alt="CSS" />
-</p>
-
----
-
-<p align="center">
-  <sub>Made for SanrioGang Archive · Pink at heart.</sub>
-</p>
+Open [the local archive](http://localhost:4321). Run `npm run astro -- dev stop` when you're done. For editing music, images or pages, see the [contributor guide](CONTRIBUTING.md).
