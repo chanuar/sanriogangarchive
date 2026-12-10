@@ -349,3 +349,28 @@ test("share metadata uses absolute URLs and served icons", async ({
     expect(response.ok(), path).toBe(true);
   }
 });
+
+test("unknown pages return a styled 404 that leads back home", async ({
+  page,
+  request,
+}) => {
+  const response = await page.goto("/esto-no-existe");
+  expect(response?.status()).toBe(404);
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText(
+    "Esta página no está en el archivo",
+  );
+  await expect(page.locator('meta[name="robots"]')).toHaveAttribute(
+    "content",
+    "noindex, nofollow",
+  );
+  await expect(
+    page.getByRole("link", { name: "VOLVER AL ARCHIVO" }),
+  ).toHaveAttribute("href", "/");
+  const sitemap = await request.get("/sitemap.xml");
+  expect(await sitemap.text()).toContain(
+    "<loc>https://sanriogangarchive.com/</loc>",
+  );
+  expect(await (await request.get("/robots.txt")).text()).toContain(
+    "Sitemap: https://sanriogangarchive.com/sitemap.xml",
+  );
+});

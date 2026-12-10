@@ -1,0 +1,115 @@
+---
+import Doodle from "../components/Doodle.astro";
+import "../styles/site.css";
+import "@fontsource/unifrakturcook/700.css";
+import "@fontsource/anton/latin-400.css";
+import "@fontsource/caveat/latin-400.css";
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#050406" />
+    <meta
+      name="description"
+      content="Esta página no existe en SanrioGang Archive."
+    />
+    <title>Página no encontrada | SanrioGang Archive</title>
+    <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">
+      Saltar al contenido
+    </a>
+    <header class="site-header">
+      <a class="wordmark" href="/">
+        SANRIOGANG ARCHIVE<span> &gt;&gt; cute // cursed // trap lore</span>
+      </a>
+      <a class="text-link" href="/">
+        VOLVER AL INICIO ↩
+      </a>
+    </header>
+    <main id="main" class="not-found">
+      <div class="not-found-cat" aria-hidden="true">
+        <Doodle kind="cat" />
+      </div>
+      <p class="eyebrow">ERROR 404 // SEÑAL PERDIDA</p>
+      <h1>Esta página no está en el archivo</h1>
+      <p class="paper not-found-tag">cute // cursed // not found</p>
+      <p class="not-found-text">
+        El enlace está roto o la página nunca existió. Vuelve al inicio para
+        seguir explorando la música, las fotos y los fragmentos del grupo.
+      </p>
+      <div class="hero-actions">
+        <a class="button hot" href="/">
+          VOLVER AL ARCHIVO <span>↩</span>
+        </a>
+        <a class="text-link" href="/#music">
+          IR A LA MÚSICA ↗
+        </a>
+      </div>
+      <p class="hand not-found-note" aria-hidden="true">
+        no angels
+        <br />
+        online ♡
+      </p>
+    </main>
+  </body>
+</html>
+
+<style>
+  .not-found {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    min-height: calc(100dvh - 64px);
+    padding: 40px 6% 72px;
+    text-align: center;
+    overflow: hidden;
+  }
+  .not-found h1 {
+    max-width: 14ch;
+    font-family: var(--gothic);
+    font-weight: 700;
+    font-size: clamp(44px, 7vw, 96px);
+    line-height: 1.02;
+    color: var(--pink);
+  }
+  .not-found-cat {
+    width: clamp(100px, 12vw, 150px);
+    color: var(--pink);
+    transform: rotate(-6deg);
+  }
+  .not-found-tag {
+    padding: 8px 18px;
+    font-size: clamp(13px, 1.4vw, 18px);
+    transform: rotate(-2deg);
+  }
+  .not-found-text {
+    max-width: 44ch;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  .not-found .hero-actions {
+    margin-top: 10px;
+  }
+  .not-found-note {
+    position: absolute;
+    right: 7%;
+    bottom: 12%;
+    color: var(--paper);
+    transform: rotate(-8deg);
+  }
+  @media (max-width: 640px) {
+    .not-found-note {
+      position: static;
+      transform: rotate(-4deg);
+    }
+  }
+</style>
