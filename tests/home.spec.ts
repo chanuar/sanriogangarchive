@@ -329,3 +329,23 @@ test("built assets exclude private references and preserve confirmed destination
   for (const src of new Set(sources))
     expect((await fs.stat(`dist${src}`)).size).toBeGreaterThan(0);
 });
+
+test("share metadata uses absolute URLs and served icons", async ({
+  page,
+  request,
+}) => {
+  await page.goto("/");
+  const meta = (selector: string) =>
+    page.locator(selector).getAttribute("content");
+  const ogImage = await meta('meta[property="og:image"]');
+  expect(ogImage).toBe("https://sanriogangarchive.com/og.jpg");
+  expect(await meta('meta[name="twitter:image"]')).toBe(ogImage);
+  expect(await meta('meta[property="og:url"]')).toBe(
+    "https://sanriogangarchive.com/",
+  );
+  expect(await page.title()).not.toContain("—");
+  for (const path of ["/og.jpg", "/favicon.ico", "/apple-touch-icon.png"]) {
+    const response = await request.get(path);
+    expect(response.ok(), path).toBe(true);
+  }
+});

@@ -5,6 +5,8 @@ import "../styles/site.css";
 import "@fontsource/unifrakturcook/700.css";
 import "@fontsource/anton/latin-400.css";
 import "@fontsource/caveat/latin-400.css";
+const SITE_URL = "https://sanriogangarchive.com";
+const title = "SanrioGang Archive | música, lore y fragmentos";
 const release = data.featuredRelease;
 const photo = (id: string) => data.media.find((m) => m.id === id)!;
 const spotify = release.spotifyUrl as string | null;
@@ -33,16 +35,31 @@ const gangPhotos = [
       content="El archivo de SanrioGang: trap under, música, imágenes y fragmentos del grupo."
     />
     <meta name="theme-color" content="#050406" />
-    <meta
-      property="og:title"
-      content="SanrioGang Archive — música, lore y fragmentos"
-    />
+    <meta property="og:title" content={title} />
     <meta
       property="og:description"
       content="Trap under, música, imágenes y fragmentos del grupo."
     />
-    <meta property="og:image" content="/assets/logo-sanriogang.webp" />
-    <title>SanrioGang Archive — música, lore y fragmentos</title>
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:site_name" content="SanrioGang Archive" />
+    <meta property="og:url" content={`${SITE_URL}/`} />
+    <meta property="og:image" content={`${SITE_URL}/og.jpg`} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Portada de SanrioGang Archive con el logo en grafiti rosa y fotos del grupo."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta
+      name="twitter:description"
+      content="Trap under, música, imágenes y fragmentos del grupo."
+    />
+    <meta name="twitter:image" content={`${SITE_URL}/og.jpg`} />
+    <title>{title}</title>
+    <link rel="canonical" href={`${SITE_URL}/`} />
     <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   </head>
