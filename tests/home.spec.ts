@@ -217,7 +217,6 @@ test("image lightbox and actual local video playback", async ({ page }) => {
   const video = page.locator("dialog[open] video");
   await expect(video).toBeVisible();
   expect(await video.evaluate((v: HTMLVideoElement) => v.paused)).toBe(true);
-  // Explicit user-triggered playback, native controls remain available.
   await video.evaluate((v: HTMLVideoElement) => v.play());
   await expect
     .poll(() => video.evaluate((v: HTMLVideoElement) => v.currentTime))
